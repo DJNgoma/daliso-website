@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:58:38.098Z",
+  "generatedAt": "2026-12-06T21:55:01.106Z",
   "source": {
     "label": "Developer folder",
     "scanMode": "top-level-plus-curated-at-labs"
@@ -111,7 +111,7 @@
       "status": "Live",
       "summary": "Personal website and publishing surface for Daliso Ngoma across work, podcasting, and software projects.",
       "order": 20,
-      "lastUpdated": "2026-11-23T16:53:10.000Z",
+      "lastUpdated": "2026-11-29T21:59:11.000Z",
       "freshnessSource": "git",
       "links": [
         {
